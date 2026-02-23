@@ -1,0 +1,31 @@
+name: englishnow
+description: A beautiful phonics learning app for children ages 3-7. Learn letter sounds, blending, digraphs, trigraphs, and tricky words.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.0.2
+  shared_preferences: ^2.2.2
+  provider: ^6.1.1
+  google_fonts: ^6.1.0
+  animated_text_kit: ^4.2.2
+  confetti_widget: ^0.7.0
+  audioplayers: ^6.0.0
+  lottie: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/audio/
